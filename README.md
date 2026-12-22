@@ -56,8 +56,6 @@ A curated archive of abstracts, author contributions, and methodological develop
 
 </td>
 </tr>
-</table>
-
 <table>
 <thead>
 <tr>
@@ -67,12 +65,9 @@ A curated archive of abstracts, author contributions, and methodological develop
 <th align="center">Quartile</th>
 <th align="center">Status</th>
 <th align="center">Stage</th>
-<th align="center">Year</th>
 </tr>
 </thead>
-
 <tbody>
-
 <tr>
   <td align="center"><b>6</b></td>
   <td><b>Time-Windowed Integrated Gradients for Explaining Restricted Mean Survival Predictions</b></td>
@@ -80,9 +75,7 @@ A curated archive of abstracts, author contributions, and methodological develop
   <td align="center">TBD</td>
   <td align="center"><img src="https://img.shields.io/badge/In%20Progress-blue" alt="In Progress"></td>
   <td align="center">📝 Drafting</td>
-  <td align="center">2026</td>
 </tr>
-
 <tr>
   <td align="center"><b>5</b></td>
   <td><b>A General Class of Semiparametric Virtual Age Models with Time-Dependent Covariates</b></td>
@@ -90,9 +83,7 @@ A curated archive of abstracts, author contributions, and methodological develop
   <td align="center">TBD</td>
   <td align="center"><img src="https://img.shields.io/badge/In%20Progress-blue" alt="In Progress"></td>
   <td align="center">📝 Drafting</td>
-  <td align="center">2027</td>
 </tr>
-
 <tr>
   <td align="center"><b>4</b></td>
   <td><b>Residual Diagnostics for Model Checking in Cox-Based Deep Survival Models</b></td>
@@ -100,19 +91,15 @@ A curated archive of abstracts, author contributions, and methodological develop
   <td align="center">TBD</td>
   <td align="center"><img src="https://img.shields.io/badge/In%20Progress-blue" alt="In Progress"></td>
   <td align="center">📝 Drafting</td>
-  <td align="center">2027</td>
 </tr>
-
 <tr>
 <td align="center"><b>3</b></td>
 <td><b>Hierarchical Variable Selection for Nonconvex Penalized Cox Models in Individual-Participant-Data Meta-Analysis</b></td>
-<td><i>Computational Statistics & Data Analysis</i></td>
+<td><i>Computational Statistics &amp; Data Analysis</i></td>
 <td align="center">🥇 Q1</td>
 <td align="center"><img src="https://img.shields.io/badge/Submitted-green" alt="Submitted"></td>
 <td align="center">⏳ Under Review</td>
-<td align="center">2026</td>
 </tr>
-
 <tr>
 <td align="center"><b>2</b></td>
 <td><b>RNN-AGT: A Recurrent Neural Network Framework for Accelerated Gap-Time Models via Gehan-Type Rank Loss</b></td>
@@ -120,9 +107,7 @@ A curated archive of abstracts, author contributions, and methodological develop
 <td align="center">🥇 Q1</td>
 <td align="center"><img src="https://img.shields.io/badge/Submitted-green" alt="Submitted"></td>
 <td align="center">🔄 Revised</td>
-<td align="center">2026</td>
 </tr>
-
 <tr>
 <td align="center"><b>1</b></td>
 <td><b>Efficient Estimation in Semiparametric Accelerated Gap-Time Models for Recurrent Event Data</b></td>
@@ -130,9 +115,7 @@ A curated archive of abstracts, author contributions, and methodological develop
 <td align="center">🥈 Q2</td>
 <td align="center"><img src="https://img.shields.io/badge/Submitted-green" alt="Submitted"></td>
 <td align="center">⏳ Under Review</td>
-<td align="center">2026</td>
 </tr>
-
 </tbody>
 </table>
 
