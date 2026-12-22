@@ -73,7 +73,6 @@ A curated archive of abstracts, author contributions, and methodological develop
 
 <tbody>
 
-<!--
 <tr>
   <td align="center"><b>6</b></td>
   <td><b>Time-Windowed Integrated Gradients for Explaining Restricted Mean Survival Predictions</b></td>
@@ -83,7 +82,6 @@ A curated archive of abstracts, author contributions, and methodological develop
   <td align="center">📝 Drafting</td>
   <td align="center">2026</td>
 </tr>
--->
 
 <tr>
   <td align="center"><b>5</b></td>
