@@ -90,7 +90,7 @@ A curated archive of abstracts, author contributions, and methodological develop
   <td align="center">TBD</td>
   <td align="center"><img src="https://img.shields.io/badge/In%20Progress-blue" alt="In Progress"></td>
   <td align="center">📝 Drafting</td>
-  <td align="center">2026</td>
+  <td align="center">2027</td>
 </tr>
 
 <tr>
@@ -100,7 +100,7 @@ A curated archive of abstracts, author contributions, and methodological develop
   <td align="center">TBD</td>
   <td align="center"><img src="https://img.shields.io/badge/In%20Progress-blue" alt="In Progress"></td>
   <td align="center">📝 Drafting</td>
-  <td align="center">2026</td>
+  <td align="center">2027</td>
 </tr>
 
 <tr>
