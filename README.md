@@ -95,7 +95,7 @@ A curated archive of abstracts, author contributions, and methodological develop
 <tr>
 <td align="center"><b>3</b></td>
 <td><b>Hierarchical Variable Selection for Nonconvex Penalized Cox Models in Individual-Participant-Data Meta-Analysis</b></td>
-<td><i>Computational Statistics &amp; Data Analysis</i></td>
+<td><i>Econometrics and Statistics, Part B: Statistics</i></td>
 <td align="center">🥇 Q1</td>
 <td align="center"><img src="https://img.shields.io/badge/Submitted-green" alt="Submitted"></td>
 <td align="center">⏳ Under Review</td>
@@ -111,7 +111,7 @@ A curated archive of abstracts, author contributions, and methodological develop
 <tr>
 <td align="center"><b>1</b></td>
 <td><b>Efficient Estimation in Semiparametric Accelerated Gap-Time Models for Recurrent Event Data</b></td>
-<td><i>Canadian Journal of Statistics</i></td>
+<td><i>Scandinavian Journal of Statistics</i></td>
 <td align="center">🥈 Q2</td>
 <td align="center"><img src="https://img.shields.io/badge/Submitted-green" alt="Submitted"></td>
 <td align="center">⏳ Under Review</td>
